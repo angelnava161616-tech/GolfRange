@@ -1,0 +1,146 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Golf Range La Marquesa | Tu swing entre los pinos</title>
+  <meta name="description" content="Campo de práctica de golf en La Marquesa, Estado de México. Cubetas de bolas, área de pasto, bolas premium y renta de bastones. Abierto todos los días de 8:00 a 17:00.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a href="#inicio" class="logo">Golf Range <span>La Marquesa</span></a>
+      <nav class="navbar__links" aria-label="Principal">
+        <a href="#precios">Precios</a>
+        <a href="#sesion">Arma tu sesión</a>
+        <a href="#ubicacion">Ubicación</a>
+      </nav>
+      <a href="#sesion" class="btn btn--primary btn--sm">Reservar</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <span class="pill">⛳ Campo de práctica · La Marquesa</span>
+          <h1>Tu swing entre los pinos. <em>Sin etiquetas.</em></h1>
+          <p>Llega, pega bolas y desconecta. Sin membresías ni código de vestimenta, solo aire fresco y buen golpe. Abierto todos los días.</p>
+          <div class="hero__actions">
+            <a href="#sesion" class="btn btn--primary">Arma tu sesión</a>
+            <a href="#precios" class="btn btn--ghost">Ver precios</a>
+          </div>
+        </div>
+        <div class="hero__media">
+          <img src="img/La%20marquesa.jpg" alt="Campo de golf rodeado de naturaleza" width="1200" height="1400">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="precios">
+      <div class="container">
+        <header class="section__head">
+          <h2>Precios claros</h2>
+          <p>Elige cómo quieres practicar. Si no traes bastones, te los rentamos.</p>
+        </header>
+        <div class="grid">
+          <article class="card">
+            <h3>Cubeta Chica</h3>
+            <p class="card__balls">50 bolas</p>
+            <p class="price">$150</p>
+          </article>
+          <article class="card card--featured">
+            <span class="badge">Más bolas</span>
+            <h3>Cubeta Grande</h3>
+            <p class="card__balls">100 bolas</p>
+            <p class="price">$150</p>
+          </article>
+          <article class="card">
+            <h3>Área de pasto</h3>
+            <p class="card__balls">Pega directo desde el pasto</p>
+            <ul class="price-list">
+              <li><span>50 bolas</span><strong>$100</strong></li>
+              <li><span>100 bolas</span><strong>$200</strong></li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Bolas premium</h3>
+            <p class="card__balls">100 bolas · nivel pro, de juego</p>
+            <p class="price">$250</p>
+          </article>
+          <article class="card">
+            <h3>Renta de bastones</h3>
+            <p class="card__balls">Precio por bastón</p>
+            <p class="price">$35</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="sesion">
+      <div class="container">
+        <header class="section__head">
+          <h2>Arma tu sesión</h2>
+          <p>Elige lo que necesitas y aparta por WhatsApp en un toque.</p>
+        </header>
+
+        <div class="calc">
+          <div class="calc__options" id="calc-rows"></div>
+
+          <aside class="calc__summary" aria-live="polite">
+            <h3>Tu resumen</h3>
+            <ul id="summary-list"><li class="muted">Aún no eliges nada.</li></ul>
+            <div class="total"><span>Total</span><strong id="total">$0</strong></div>
+            <a id="whatsapp-btn" class="btn btn--primary btn--block is-disabled" href="#" target="_blank" rel="noopener" aria-disabled="true">Apartar por WhatsApp</a>
+            <p class="hint">Se abrirá WhatsApp con tu pedido listo para enviar.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="ubicacion">
+      <div class="container">
+        <header class="section__head">
+          <h2>Ubicación y horarios</h2>
+          <p>La Marquesa, Estado de México.</p>
+        </header>
+        <div class="location">
+          <div class="location__info">
+            <article class="card">
+              <h3>Horario de atención</h3>
+              <ul class="hours">
+                <li><span>Todos los días</span><strong>8:00 a.m. – 5:00 p.m.</strong></li>
+                <li><span>Días de cierre</span><strong>Ninguno, abrimos los 365 días</strong></li>
+              </ul>
+            </article>
+            <p class="notice">🧥 <span><strong>Lleva chamarra.</strong> En La Marquesa el clima es fresco, sobre todo en la mañana y al atardecer.</span></p>
+          </div>
+          <div class="map">
+            <iframe title="Mapa de Golf Range La Marquesa" src="https://www.google.com/maps?q=Golf+Range+La+Marquesa,+Carr.+M%C3%A9xico+-+Toluca+2502,+La+Marquesa,+M%C3%A9x.&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#inicio" class="logo">Golf Range <span>La Marquesa</span></a>
+      <ul class="socials">
+        <li><a href="https://wa.me/527208093967" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></li>
+      </ul>
+      <p>© <span id="year">2026</span> Golf Range La Marquesa. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
